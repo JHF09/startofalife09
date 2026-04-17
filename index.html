@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inherited Silence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #0f172a, #020617);
+      color: #e2e8f0;
+      overflow-x: hidden;
+    }
+
+    section {
+      padding: 100px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      opacity: 0.85;
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Golden divider */
+    .divider {
+      width: 0;
+      height: 2px;
+      background: gold;
+      margin: 20px auto;
+      animation: expand 2s ease forwards;
+    }
+
+    @keyframes expand {
+      to { width: 250px; }
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(45deg, gold, #facc15);
+      color: black;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.08);
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: rgba(255,255,255,0.08);
+    }
+
+    /* Falling coins */
+    .coin {
+      position: fixed;
+      top: -20px;
+      font-size: 1.2rem;
+      animation: fall linear infinite;
+      opacity: 0.4;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh); }
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Coins -->
+  <div class="coin" style="left:10%; animation-duration:6s">💰</div>
+  <div class="coin" style="left:30%; animation-duration:8s">💰</div>
+  <div class="coin" style="left:60%; animation-duration:7s">💰</div>
+  <div class="coin" style="left:80%; animation-duration:9s">💰</div>
+
+  <section class="hero">
+    <h1>Inherited Silence</h1>
+    <div class="divider"></div>
+    <p>He was given everything… except the right to enjoy it.</p>
+    <button class="btn">Begin Story</button>
+  </section>
+
+  <section>
+    <h2>The Son</h2>
+    <p>
+      Born into unimaginable wealth, yet denied every comfort.
+      No inheritance. No shortcuts. Only discipline.
+      He studied, worked, and built himself — alone.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Father</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Harsh</h3>
+        <p>He gave nothing, not even acknowledgment.</p>
+      </div>
+      <div class="card">
+        <h3>Watching</h3>
+        <p>Every step was seen, every effort measured.</p>
+      </div>
+      <div class="card">
+        <h3>Waiting</h3>
+        <p>For the day his son becomes more than wealth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Realization</h2>
+    <p>
+      When he finally achieved everything on his own,
+      the father changed.
+      Not because of success… but because of who his son became.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Truth About Wealth</h2>
+    <p>
+      Money can create comfort, but not meaning.
+      It can build a life — or destroy it.
+      It can vanish in a moment.
+      That’s why it should never be the only source of happiness.
+    </p>
+  </section>
+
+  <section>
+    <h2>The Gift</h2>
+    <p>
+      “Even if you waste it all… I’ll still be proud.”
+      Because for the first time —
+      he didn’t inherit wealth.
+      He inherited life.
+    </p>
+    <button class="btn">Chapter 1</button>
+  </section>
+
+  <footer>
+    © 2026 Inherited Silence
+  </footer>
+
+</body>
+</html>
